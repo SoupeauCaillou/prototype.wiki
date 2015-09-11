@@ -1,1 +1,4 @@
-Welcome to the prototype wiki!
+- [ ] Afficher des rectangles de tailles différentes en arrière plan pour faire un décor
+- [ ] Afficher le véhicule au 1er plan
+- [ ] Faire avancer le véhicule qd on touche l'écran (utiliser Physics)
+- [ ] Faire avancer la caméra pour suivre le véhicule
