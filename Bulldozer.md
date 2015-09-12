@@ -1,5 +1,6 @@
-- [ ] Afficher des rectangles de tailles différentes en arrière plan pour faire un décor
+- [x] Afficher des rectangles de tailles différentes en arrière plan pour faire un décor
 - [x] Afficher le véhicule au 1er plan
 - [x] Faire avancer le véhicule qd on touche l'écran (utiliser Physics)
 - [x] Faire avancer la caméra pour suivre le véhicule
-- [ ] Créer une palette sympa pour les batiments avec [cette technique](http://iquilezles.org/www/articles/palettes/palettes.htm)
+- [x] Créer une palette sympa pour les batiments avec [cette technique](http://iquilezles.org/www/articles/palettes/palettes.htm)
+- [ ] Ajouter le camion de pompier
